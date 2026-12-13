@@ -26,7 +26,7 @@ Evaluated on **Intel Core Ultra 5 225H (CPU, 640x480 input resolution, 30-frame 
 
 1. **Clone the repository**
    ```bash
-   git clone https://https://github.com
+   git clone https://github.com/Masalakeerthana/autonomous-recon-ugv.git
    cd autonomous-recon-ugv
    ```
 
